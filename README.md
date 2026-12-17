@@ -65,7 +65,7 @@ const uchal = {
 <tr>
   <td><a href="https://github.com/tmuchal/Pixel-ITProfile"><b>Pixel-ITProfile</b></a></td>
   <td>TypeScript</td>
-  <td>GitHub 프로필에 넣는 픽셀아트 고양이 방 카드. 위 배너가 이것</td>
+  <td>GitHub 프로필에 넣는 픽셀아트 고양이 방 카드. 아래 고양이 방이 이것</td>
 </tr>
 <tr>
   <td><a href="https://github.com/tmuchal/AI-Blockchain-callender"><b>AI-Blockchain-callender</b></a></td>
