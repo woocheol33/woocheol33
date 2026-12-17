@@ -2,13 +2,13 @@
 
 # 우찰 UCHAL 🕶️
 
-**기술은 낙관주의자의 눈으로 읽고, 누구보다 빨리 써먹습니다.**<br>
-**그게 제가 부의 추월차선을 넘는 방식입니다.** 🏎️
+**새로운 기술을 낙관적으로 바라보고, 누구보다 빠르게 활용합니다.**<br>
+**그게 제가 부의 추월차선에 올라타는 방식입니다.** 🏎️
 
-낮엔 일터에 AI를 심는 AX 매니저.<br>
-밤엔 Claude랑 프로덕트를 찍고, 카메라 없이 영상을 찍고, 채널을 굴립니다.<br>
-여긴 잘한 걸 자랑하는 곳이 아니라 **배우는 과정을 통째로 까는 곳**.<br>
-막힌 데까지 다 올릴 테니, 옆에서 같이 크실 분은 들어오세요. 🐹
+낮에는 회사에서 AI 도입을 이끄는 AX 매니저로 일하고,<br>
+밤에는 Claude로 서비스를 만들고, AI로 영상을 만들고, 유튜브 채널을 운영합니다.<br>
+이곳은 잘한 것만 모아 둔 곳이 아니라 **배우는 과정을 그대로 공개하는 곳**입니다.<br>
+막혔던 부분까지 모두 기록하니, 함께 성장하고 싶은 분은 편하게 둘러보세요. 🐹
 
 [![X](https://img.shields.io/badge/X-@tm__uchal-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/tm_uchal)
 [![YouTube](https://img.shields.io/badge/YouTube-데잘알-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCA-g-EzCb2ZdWTv5Gt1wcLA)
@@ -17,24 +17,24 @@
 
 <br clear="right">
 
-> **한 줄 요약** &nbsp; 낙관으로 읽고 → 빠르게 응용하고 → 주소로 남긴다. 브랜드는 페이지로, 아이디어는 프로덕트로, 배운 건 가이드로.
+> **한 줄 요약** &nbsp; 새 기술을 낙관적으로 보고, 빠르게 만들어 보고, 누구나 볼 수 있게 공개합니다.
 
-| 🏆 | 🌐 | 🎬 | 📚 | 📺 |
-|:-:|:-:|:-:|:-:|:-:|
-| **바이브톤 수상**<br><sub>Dragon Stakes</sub> | **몰입형 웹 6개**<br><sub>브랜드 페이지</sub> | **카메라 0대**<br><sub>AI로만 찍은 영상</sub> | **공개 가이드 4편**<br><sub>배운 걸 그대로</sub> | **유튜브 데잘알**<br><sub>What if? We do the math.</sub> |
+| 🏆 | 🌐 | 🛠 | 📺 |
+|:-:|:-:|:-:|:-:|
+| **바이브톤 수상**<br><sub>Dragon Stakes</sub> | **몰입형 웹사이트 6개**<br><sub>브랜드 페이지</sub> | **공개 서비스 6개**<br><sub>누구나 써 볼 수 있게</sub> | **유튜브 데잘알**<br><sub>What if? We do the math.</sub> |
 
 ## A little more about me...
 
 ```js
 const uchal = {
-  day:   "AX Manager — 현장에 AI 심기",
-  night: ["Product Builder", "Brand Page Maker", "Video Maker", "Channel Runner"],
-  lens:  "Optimist — 기술은 기회부터 본다",
-  speed: "읽자마자 응용",
+  day:   "AX Manager — 회사에 AI 도입하기",
+  night: ["Product Builder", "Brand Page Maker", "Video Maker", "YouTuber"],
+  lens:  "Optimist — 새 기술에서 기회를 먼저 찾기",
+  speed: "보자마자 직접 만들어 보기",
   lane:  "부의 추월차선 🏎️",
   stack: {
     build: ["Claude Code", "Lovable", "Vercel"],
-    film:  ["Higgsfield", "Google Flow", "HeyGen", "Blender"],
+    video: ["Higgsfield", "Google Flow", "HeyGen", "Blender"],
   },
   building: {
       aiTools: ["10XAI"],
@@ -44,125 +44,118 @@ const uchal = {
      devTools: ["Pixel-ITProfile"],
   },
   belief: "자기다움은 잘하는 데서가 아니라, 안 하는 데서 나온다",
-  mode:   "teacher 말고 study buddy",
-  funFact: "나폴레옹도 해 봤고, 바이브톤에선 용도 탑니다 🐉",
+  mode:   "가르치는 사람보다 함께 공부하는 사람",
+  funFact: "나폴레옹이 되어 보기도 하고, 바이브톤에선 용을 타기도 합니다 🐉",
 };
 ```
 
-## 🧱 브랜드를 페이지로
+## 🧱 브랜드 페이지
 
-설명하는 페이지 말고 **갖고 싶게, 가고 싶게** 만드는 페이지.<br>
-규칙은 하나예요. **자기다움으로 열고, 파는 자리로 닫는다.**
+설명만 늘어놓는 페이지가 아니라, **갖고 싶고 가 보고 싶어지는** 페이지를 만듭니다.<br>
+원칙은 하나입니다. **브랜드다움으로 시작해서, 구매나 신청으로 마무리한다.**
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://claude-fastlane.higgsfield.app"><img src="./assets/cards/fastlane.jpg" alt="THE CLAUDE FASTLANE"></a><br><b>🐹 THE CLAUDE FASTLANE</b><br><sub>추월차선 워크샵. 10XAI 원데이 모집. 나폴레옹부터 랩까지, 스크롤하면 이야기가 굴러갑니다 → 신청으로 닫기</sub></td>
-<td width="33%" valign="top"><a href="https://noainostory.higgsfield.app"><img src="./assets/cards/noaino.jpg" alt="NO AI, NO STORY"></a><br><b>📖 NO AI, NO STORY.</b><br><sub>개인 브랜드 홈. 스크롤이 곧 영상의 재생 헤드</sub></td>
-<td width="33%" valign="top"><a href="https://goodgorilla-deck.higgsfield.app"><img src="./assets/cards/gorilla.jpg" alt="착한고릴라"></a><br><b>🦍 착한고릴라</b><br><sub>디자인 에이전시 콘셉트. 디렉터 고릴라가 원고부터 읽는 웹 장표 → 미팅 요청으로 닫기</sub></td>
+<td width="33%" valign="top"><a href="https://claude-fastlane.higgsfield.app"><img src="./assets/cards/fastlane.jpg" alt="THE CLAUDE FASTLANE"></a><br><b>🐹 THE CLAUDE FASTLANE</b><br><sub>Claude 활용 원데이 워크샵 모집 페이지. 스크롤을 내리면 이야기와 영상이 이어지고, 마지막에 신청으로 연결됩니다</sub></td>
+<td width="33%" valign="top"><a href="https://noainostory.higgsfield.app"><img src="./assets/cards/noaino.jpg" alt="NO AI, NO STORY"></a><br><b>📖 NO AI, NO STORY.</b><br><sub>개인 브랜드 홈페이지. 스크롤에 맞춰 영상이 재생됩니다</sub></td>
+<td width="33%" valign="top"><a href="https://goodgorilla-deck.higgsfield.app"><img src="./assets/cards/gorilla.jpg" alt="착한고릴라"></a><br><b>🦍 착한고릴라</b><br><sub>디자인 에이전시 콘셉트의 웹 제안서. 고릴라 디렉터가 안내하고, 마지막에 미팅 요청으로 연결됩니다</sub></td>
 </tr>
 </table>
 
-## 🛠 아이디어를 프로덕트로
+## 🛠 만든 서비스
 
-불편 하나 → 주말 안에 0→1 → 누구나 눌러 보는 주소.
+불편했던 점 하나에서 시작해, 주말 안에 동작하는 버전을 만들고, 누구나 써 볼 수 있게 공개합니다.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://dragon-stakes.vercel.app"><img src="./assets/cards/dragon.jpg" alt="Dragon Stakes"></a><br><b>🐉 Dragon Stakes</b> <sub>🏆 바이브톤 수상</sub><br><sub>용 타고 남의 것까지 챙겨 가는 브라우저 3D 게임</sub></td>
-<td width="33%" valign="top"><a href="https://everything-is-ok.lovable.app"><img src="./assets/cards/pilsa.jpg" alt="필사아잇"></a><br><b>🐼 필사아잇</b><br><sub>매일 한 줄 따라 쓰며 판다와 마음 가꾸기</sub></td>
-<td width="33%" valign="top"><a href="https://daily-english-routine.lovable.app"><img src="./assets/cards/youngkku.jpg" alt="영뀨"></a><br><b>⚡ 영뀨</b><br><sub>하루 15분, 초압축 영어 콘텐츠 큐레이션</sub></td>
+<td width="33%" valign="top"><a href="https://dragon-stakes.vercel.app"><img src="./assets/cards/dragon.jpg" alt="Dragon Stakes"></a><br><b>🐉 Dragon Stakes</b> <sub>🏆 바이브톤 수상</sub><br><sub>용을 타고 날아다니며 보물을 차지하는 3D 게임</sub></td>
+<td width="33%" valign="top"><a href="https://everything-is-ok.lovable.app"><img src="./assets/cards/pilsa.jpg" alt="필사아잇"></a><br><b>🐼 필사아잇</b><br><sub>매일 한 문장씩 따라 쓰며 마음을 돌보는 필사 앱</sub></td>
+<td width="33%" valign="top"><a href="https://daily-english-routine.lovable.app"><img src="./assets/cards/youngkku.jpg" alt="영뀨"></a><br><b>⚡ 영뀨</b><br><sub>하루 15분, 짧은 영어 콘텐츠로 공부하는 앱</sub></td>
 </tr>
 </table>
 
 <details>
-<summary><b>전체 프로덕트 6개 보기</b></summary>
+<summary><b>전체 서비스 6개 보기</b></summary>
 
 <table width="100%">
 <tr>
   <td width="200"><a href="https://github.com/tmuchal/10XAI"><b>10XAI</b></a></td>
   <td width="96">JavaScript</td>
-  <td>"원 프롬프트로 SaaS 완성" 같은 글을 넣으면 단계별 보드로 쪼개고, 빠진 단계·보안·비용·재현성을 재서 주장과 실제를 나눔</td>
+  <td>"원 프롬프트로 SaaS 완성" 같은 글을 넣으면 단계별로 나눠 보여 주고, 빠진 단계·보안·비용을 따져 실제로 가능한지 알려 주는 도구</td>
 </tr>
 <tr>
   <td><a href="https://github.com/tmuchal/dragon-stakes"><b>dragon-stakes</b></a></td>
   <td>JavaScript</td>
-  <td>용을 타고 하늘의 판돈을 빼앗아 오는 게임. Rare Friends 바이브톤 출품작 · <a href="https://dragon-stakes.vercel.app">플레이</a></td>
+  <td>용을 타고 날아다니며 보물을 차지하는 3D 게임. 바이브톤 수상작 · <a href="https://dragon-stakes.vercel.app">플레이하기</a></td>
 </tr>
 <tr>
   <td><a href="https://github.com/tmuchal/Tekvent"><b>Tekvent</b></a></td>
   <td>TypeScript</td>
-  <td>아시아·중동 AI 행사 캘린더 · <a href="https://tmuchal.github.io/Tekvent/">바로 보기</a></td>
+  <td>아시아·중동 AI 행사를 한눈에 모아 보는 캘린더 · <a href="https://tmuchal.github.io/Tekvent/">열어 보기</a></td>
 </tr>
 <tr>
   <td><a href="https://github.com/tmuchal/pilsaaht"><b>pilsaaht</b></a></td>
   <td>—</td>
-  <td>필사아잇. 매일 한 줄 따라 쓰며 판다와 마음 가꾸기 · <a href="https://everything-is-ok.lovable.app">바로 쓰기</a></td>
+  <td>필사아잇. 매일 한 문장씩 따라 쓰며 마음을 돌보는 필사 앱 · <a href="https://everything-is-ok.lovable.app">써 보기</a></td>
 </tr>
 <tr>
   <td><a href="https://github.com/tmuchal/youngkku"><b>youngkku</b></a></td>
   <td>—</td>
-  <td>영뀨. 하루 1분 영어 콘텐츠 큐레이션 · <a href="https://daily-english-routine.lovable.app">바로 보기</a></td>
+  <td>영뀨. 하루 15분, 짧은 영어 콘텐츠로 공부하는 앱 · <a href="https://daily-english-routine.lovable.app">열어 보기</a></td>
 </tr>
 <tr>
   <td><a href="https://github.com/tmuchal/Pixel-ITProfile"><b>Pixel-ITProfile</b></a></td>
   <td>TypeScript</td>
-  <td>GitHub 프로필에 넣는 픽셀아트 고양이 방 카드. 아래 고양이 방이 이것</td>
+  <td>GitHub 프로필에 넣는 픽셀아트 고양이 방 카드. 이 페이지 맨 아래 그림이 바로 이것</td>
 </tr>
 </table>
 
 </details>
 
-## 📚 배운 걸 그대로 까는 가이드
+## 📚 직접 해 보고 정리한 글
 
-가르치려고 쓴 게 아니라, 내가 해 보고 막힌 데까지 적은 노트입니다. 같이 따라 해 보세요.
+가르치려고 쓴 글이 아니라, 제가 직접 해 보면서 막혔던 부분까지 정리한 기록입니다. 함께 따라 해 보세요.
 
 <table>
 <tr>
-<td width="25%" valign="top"><a href="https://uchal-immersive-guide.vercel.app"><img src="./assets/cards/immersive.jpg" alt="몰입형 홈페이지"></a><br><b>몰입형 홈페이지</b><br><sub>수백만 뷰 그 페이지들, Claude와 Higgsfield로</sub></td>
-<td width="25%" valign="top"><a href="https://uchal-claude-setup.vercel.app"><img src="./assets/cards/setup.jpg" alt="Claude 기본 세팅"></a><br><b>Claude 기본 세팅</b><br><sub>완전 자동화를 위한 첫 세팅</sub></td>
-<td width="25%" valign="top"><a href="https://uchal-claude-game.vercel.app"><img src="./assets/cards/game.jpg" alt="Claude로 게임"></a><br><b>Claude로 게임</b><br><sub>Dragon Stakes를 만든 순서 그대로</sub></td>
-<td width="25%" valign="top"><a href="https://uchal-opus-motion.vercel.app"><img src="./assets/cards/opusmotion.jpg" alt="모션그래픽"></a><br><b>코드로 모션그래픽</b><br><sub>Every chart has a reason.</sub></td>
+<td width="25%" valign="top"><a href="https://uchal-immersive-guide.vercel.app"><img src="./assets/cards/immersive.jpg" alt="몰입형 홈페이지 만들기"></a><br><b>몰입형 홈페이지 만들기</b><br><sub>Claude와 Higgsfield로 만드는 법</sub></td>
+<td width="25%" valign="top"><a href="https://uchal-claude-setup.vercel.app"><img src="./assets/cards/setup.jpg" alt="Claude 기본 설정"></a><br><b>Claude 기본 설정</b><br><sub>자동화를 위한 첫 설정</sub></td>
+<td width="25%" valign="top"><a href="https://uchal-claude-game.vercel.app"><img src="./assets/cards/game.jpg" alt="Claude로 게임 만들기"></a><br><b>Claude로 게임 만들기</b><br><sub>Dragon Stakes를 만든 과정 그대로</sub></td>
+<td width="25%" valign="top"><a href="https://uchal-opus-motion.vercel.app"><img src="./assets/cards/opusmotion.jpg" alt="코드로 만드는 모션그래픽"></a><br><b>코드로 만드는 모션그래픽</b><br><sub>Claude에게 코드로 시켜서 만드는 법</sub></td>
 </tr>
 </table>
 
-## 🎬 카메라 없이 찍은 것들
+## 🎬 AI로 만든 영상
 
-촬영 장비는 노트북 하나. Higgsfield · Google Flow · HeyGen · Blender.
+촬영 없이 노트북 하나로 만듭니다. 유튜브 데잘알 영상과 3D 캐릭터 작업 중 일부입니다.
 
 <p>
-  <img height="190" alt="hamster on a skateboard" src="./assets/hamster.gif">
-  <img height="190" alt="hamster breaking through glass" src="./assets/glass.gif">
-  <img height="190" alt="travel scene" src="./assets/travel.gif">
-  <img height="190" alt="kimchi cafe universe" src="./assets/kimchi.gif">
+  <img width="24%" alt="3D UCHAL on a data center roof" src="./assets/v_datacenter.gif">
+  <img width="24%" alt="3D UCHAL at a modular apartment factory" src="./assets/v_modular.gif">
+  <img width="24%" alt="3D UCHAL counting coins" src="./assets/v_texas.gif">
+  <img width="24%" alt="Cherry cat and friends" src="./assets/v_cherry.gif">
 </p>
 
-## 📺 굴리는 채널
+## 📺 운영 중인 채널
 
 <a href="https://www.youtube.com/channel/UCA-g-EzCb2ZdWTv5Gt1wcLA"><img width="100%" alt="데잘알 — What if? We do the math." src="./assets/dejalal-strip.jpg"></a>
 
-| 채널 | 하는 것 |
+| 채널 | 내용 |
 |---|---|
-| ▶️ [**데잘알**](https://www.youtube.com/channel/UCA-g-EzCb2ZdWTv5Gt1wcLA) | 말도 안 되는 가정을 진지하게 계산해 보는 3D 영상 |
-| 𝕏 [**@tm_uchal**](https://x.com/tm_uchal) | 써 보고, 만들어 보고, 깨진 것까지 그날그날 |
-| 📸 [**@tm_uchal**](https://instagram.com/tm_uchal) | 릴스·카드뉴스로 짧게 |
+| ▶️ [**데잘알**](https://www.youtube.com/channel/UCA-g-EzCb2ZdWTv5Gt1wcLA) | 엉뚱한 가정을 진지하게 계산해 보는 3D 영상 |
+| 𝕏 [**@tm_uchal**](https://x.com/tm_uchal) | 직접 써 보고 만들어 본 것들을 그때그때 공유 |
+| 📸 [**@tm_uchal**](https://instagram.com/tm_uchal) | 릴스와 카드뉴스 |
 
-## 🤝 같이 크는 법
+## 🤝 함께 성장하는 방식
 
-| | 이렇게 합니다 |
+| | |
 |---|---|
-| 🧩 출발 | 내가 실제로 걸린 불편 하나. 남이 좋다는 아이디어 말고 |
-| ⚡ 속도 | 주말 안에 0→1. 완벽보다 돌아가는 것 먼저 |
-| 🎨 브랜드 | 기능 목록보다 첫 화면의 "갖고 싶다"가 먼저 |
-| 🪤 실패 | 막힌 곳, 버린 판, 크레딧 날린 것까지 같이 올림 |
-| 🔁 같이 | 따라 해 본 사람이 생기면 그 판이 다음 재료 |
-
-## Next up
-
-- [ ] **tekvent-mcp** — Tekvent 행사 일정을 AI가 바로 찾아 주는 MCP 서버
-- [ ] **10xai-mcp** — "이거 진짜 돼?"를 AI 대화창에서 바로 재 보는 MCP
-- [ ] **solo-cs** — 1인 셀러를 위한 여러 쇼핑몰 문의 한 화면 정리
-- [ ] **daily-kit** — 필사아잇·영뀨처럼 하루 1분 습관 앱을 찍어 내는 틀
+| 🧩 시작 | 남들이 좋다는 아이디어보다, 제가 직접 겪은 불편에서 시작합니다 |
+| ⚡ 속도 | 완벽하게 만들기보다 먼저 동작하게 만듭니다 |
+| 🎨 브랜드 | 기능보다 첫 화면에서 느껴지는 매력을 먼저 챙깁니다 |
+| 🪤 실패 | 막혔던 부분과 실패한 시도도 함께 공개합니다 |
+| 🔁 함께 | 따라 해 본 분들의 결과물이 다음 작업의 출발점이 됩니다 |
 
 <img width="100%" alt="pixel cat working in a room" src="./assets/cat-room.svg">
 
-<sub>잘해서 만드는 게 아니라, 만들면서 같이 늡니다. &nbsp;·&nbsp; 다음 것도 만드는 중.</sub>
+<sub>잘해서 만드는 게 아니라, 만들면서 함께 성장합니다. &nbsp;·&nbsp; 다음 작업도 진행 중입니다.</sub>
