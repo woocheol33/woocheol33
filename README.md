@@ -2,8 +2,7 @@
 
 # 우찰 UCHAL 🕶️
 
-**웹, 앱, 블록체인. 격동기마다 뒤에서 따라갔습니다.**<br>
-**AI에선 처음으로 앞줄에 서 보는 중입니다.**
+**AI 하나만 붙잡고, 앞줄에 서 보는 중입니다.**
 
 낮엔 일터에 AI를 심는 AX 매니저.<br>
 밤엔 Claude랑 프로덕트를 찍고, 카메라 없이 영상을 찍고, 채널을 굴립니다.<br>
@@ -29,7 +28,7 @@
 const uchal = {
   day:   "AX Manager — 현장에 AI 심기",
   night: ["Product Builder", "Brand Page Maker", "Video Maker", "Channel Runner"],
-  path:  ["Product", "Web agency", "App ventures", "Web3", "AX", "???"],
+  focus: "AI only ✦",
   stack: {
     build: ["Claude Code", "Lovable", "Vercel"],
     film:  ["Higgsfield", "Google Flow", "HeyGen", "Blender"],
@@ -37,7 +36,7 @@ const uchal = {
   building: {
       aiTools: ["10XAI"],
         games: ["dragon-stakes"],
-     calendar: ["Tekvent", "AI-Blockchain-callender"],
+     calendar: ["Tekvent"],
     dailyApps: ["pilsaaht", "youngkku"],
      devTools: ["Pixel-ITProfile"],
   },
@@ -73,7 +72,7 @@ const uchal = {
 </table>
 
 <details>
-<summary><b>전체 프로덕트 7개 보기</b></summary>
+<summary><b>전체 프로덕트 6개 보기</b></summary>
 
 <table width="100%">
 <tr>
@@ -89,7 +88,7 @@ const uchal = {
 <tr>
   <td><a href="https://github.com/tmuchal/Tekvent"><b>Tekvent</b></a></td>
   <td>TypeScript</td>
-  <td>아시아·중동 AI & 블록체인 행사 캘린더 · <a href="https://tmuchal.github.io/Tekvent/">바로 보기</a></td>
+  <td>아시아·중동 AI 행사 캘린더 · <a href="https://tmuchal.github.io/Tekvent/">바로 보기</a></td>
 </tr>
 <tr>
   <td><a href="https://github.com/tmuchal/pilsaaht"><b>pilsaaht</b></a></td>
@@ -105,11 +104,6 @@ const uchal = {
   <td><a href="https://github.com/tmuchal/Pixel-ITProfile"><b>Pixel-ITProfile</b></a></td>
   <td>TypeScript</td>
   <td>GitHub 프로필에 넣는 픽셀아트 고양이 방 카드. 아래 고양이 방이 이것</td>
-</tr>
-<tr>
-  <td><a href="https://github.com/tmuchal/AI-Blockchain-callender"><b>AI-Blockchain-callender</b></a></td>
-  <td>TypeScript</td>
-  <td>글로벌 AI·블록체인 컨퍼런스 일정판. Tekvent의 첫 버전 · <a href="https://tmuchal.github.io/AI-Blockchain-callender/">바로 보기</a></td>
 </tr>
 </table>
 
