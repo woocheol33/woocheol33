@@ -2,7 +2,8 @@
 
 # 우찰 UCHAL 🕶️
 
-**AI 하나만 붙잡고, 앞줄에 서 보는 중입니다.**
+**기술은 낙관주의자의 눈으로 읽고, 누구보다 빨리 써먹습니다.**<br>
+**그게 제가 부의 추월차선을 넘는 방식입니다.** 🏎️
 
 낮엔 일터에 AI를 심는 AX 매니저.<br>
 밤엔 Claude랑 프로덕트를 찍고, 카메라 없이 영상을 찍고, 채널을 굴립니다.<br>
@@ -16,7 +17,7 @@
 
 <br clear="right">
 
-> **한 줄 요약** &nbsp; 브랜드는 페이지로, 아이디어는 프로덕트로, 배운 건 가이드로. 전부 주소가 있습니다.
+> **한 줄 요약** &nbsp; 낙관으로 읽고 → 빠르게 응용하고 → 주소로 남긴다. 브랜드는 페이지로, 아이디어는 프로덕트로, 배운 건 가이드로.
 
 | 🏆 | 🌐 | 🎬 | 📚 | 📺 |
 |:-:|:-:|:-:|:-:|:-:|
@@ -28,7 +29,9 @@
 const uchal = {
   day:   "AX Manager — 현장에 AI 심기",
   night: ["Product Builder", "Brand Page Maker", "Video Maker", "Channel Runner"],
-  focus: "AI only ✦",
+  lens:  "Optimist — 기술은 기회부터 본다",
+  speed: "읽자마자 응용",
+  lane:  "부의 추월차선 🏎️",
   stack: {
     build: ["Claude Code", "Lovable", "Vercel"],
     film:  ["Higgsfield", "Google Flow", "HeyGen", "Blender"],
@@ -53,7 +56,7 @@ const uchal = {
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://claude-fastlane.higgsfield.app"><img src="./assets/cards/fastlane.jpg" alt="THE CLAUDE FASTLANE"></a><br><b>🐹 THE CLAUDE FASTLANE</b><br><sub>10XAI 원데이 워크샵 모집. 나폴레옹부터 랩까지, 스크롤하면 이야기가 굴러갑니다 → 신청으로 닫기</sub></td>
+<td width="33%" valign="top"><a href="https://claude-fastlane.higgsfield.app"><img src="./assets/cards/fastlane.jpg" alt="THE CLAUDE FASTLANE"></a><br><b>🐹 THE CLAUDE FASTLANE</b><br><sub>추월차선 워크샵. 10XAI 원데이 모집. 나폴레옹부터 랩까지, 스크롤하면 이야기가 굴러갑니다 → 신청으로 닫기</sub></td>
 <td width="33%" valign="top"><a href="https://noainostory.higgsfield.app"><img src="./assets/cards/noaino.jpg" alt="NO AI, NO STORY"></a><br><b>📖 NO AI, NO STORY.</b><br><sub>개인 브랜드 홈. 스크롤이 곧 영상의 재생 헤드</sub></td>
 <td width="33%" valign="top"><a href="https://goodgorilla-deck.higgsfield.app"><img src="./assets/cards/gorilla.jpg" alt="착한고릴라"></a><br><b>🦍 착한고릴라</b><br><sub>디자인 에이전시 콘셉트. 디렉터 고릴라가 원고부터 읽는 웹 장표 → 미팅 요청으로 닫기</sub></td>
 </tr>
