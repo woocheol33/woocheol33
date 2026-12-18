@@ -1,6 +1,7 @@
+<a href="https://claude-fastlane.higgsfield.app"><img align="right" width="250" alt="Napoleon UCHAL riding into the AI era" src="./assets/napoleon.gif"></a>
+
 # 우찰 UCHAL 🕶️
 
-<a href="https://claude-fastlane.higgsfield.app"><img align="right" width="215" alt="Napoleon UCHAL riding into the AI era" src="./assets/napoleon.gif"></a>
 
 **새로운 기술을 낙관적으로 바라보고, 누구보다 빠르게 활용합니다.**<br>
 **그게 제가 부의 추월차선에 올라타는 방식입니다.** 🏎️
