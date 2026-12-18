@@ -1,6 +1,6 @@
 <a href="https://claude-fastlane.higgsfield.app"><img align="right" width="250" alt="Napoleon UCHAL riding into the AI era" src="./assets/napoleon.gif"></a>
 
-# 우찰 UCHAL 🕶️
+<h3>우찰 UCHAL 🕶️</h3>
 
 **새로운 기술을 낙관적으로 바라보고, 누구보다 빠르게 활용합니다.**<br>
 **그게 제가 부의 추월차선에 올라타는 방식입니다.** 🏎️
@@ -128,6 +128,12 @@ const uchal = {
 ## 🎬 AI로 만든 영상
 
 촬영 없이 노트북 하나로 만듭니다. 유튜브 데잘알 영상과 3D 캐릭터 작업 중 일부입니다.
+
+### 🗽 뉴욕 타임스퀘어 전광판에 걸린 제 AI 영상
+
+<img width="100%" alt="UCHAL AI video on a Times Square billboard" src="./assets/timessquare.gif">
+
+<sub>가운데 큰 화면에 나오는 한국풍 3D 영상 「Once upon a time」이 제가 만든 영상입니다.</sub>
 
 <p>
   <img width="24%" alt="3D UCHAL on a data center roof" src="./assets/v_datacenter.gif">
