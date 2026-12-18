@@ -129,11 +129,17 @@ const uchal = {
 
 촬영 없이 노트북 하나로 만듭니다. 유튜브 데잘알 영상과 3D 캐릭터 작업 중 일부입니다.
 
-### 🗽 뉴욕 타임스퀘어 전광판에 걸린 제 AI 영상
-
-<img width="100%" alt="UCHAL AI video on a Times Square billboard" src="./assets/timessquare.gif">
-
-<sub>가운데 큰 화면에 나오는 한국풍 3D 영상 「Once upon a time」이 제가 만든 영상입니다.</sub>
+<table>
+<tr>
+<td width="58%"><img width="100%" alt="UCHAL AI video on a Times Square billboard" src="./assets/timessquare_wide.gif"></td>
+<td valign="middle">
+<b>🗽 뉴욕 타임스퀘어 전광판</b><br><br>
+가운데 빨간 화면에 나오는 한국풍 3D 영상<br>
+「Once upon a time」이 제가 만든 영상입니다.<br><br>
+<sub>노트북 한 대로 만든 AI 영상이 타임스퀘어에 걸렸습니다.</sub>
+</td>
+</tr>
+</table>
 
 <p>
   <img width="24%" alt="3D UCHAL on a data center roof" src="./assets/v_datacenter.gif">
