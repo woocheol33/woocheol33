@@ -1,14 +1,14 @@
-<a href="https://claude-fastlane.higgsfield.app"><img align="right" width="250" alt="Napoleon UCHAL riding into the AI era" src="./assets/napoleon.gif"></a>
+# 우찰 UCHAL 🕶️
 
-<h3>우찰 UCHAL 🕶️</h3>
+<a href="https://claude-fastlane.higgsfield.app"><img align="right" width="250" alt="Napoleon UCHAL riding into the AI era" src="./assets/napoleon.gif"></a>
 
 **새로운 기술을 낙관적으로 바라보고, 누구보다 빠르게 활용합니다.**<br>
 **그게 제가 부의 추월차선에 올라타는 방식입니다.** 🏎️
 
-낮에는 회사에서 AI 도입을 이끄는 AX 매니저로 일하고,<br>
-밤에는 Claude로 서비스를 만들고, AI로 영상을 만들고, 유튜브 채널을 운영합니다.<br>
-이곳은 잘한 것만 모아 둔 곳이 아니라 **배우는 과정을 그대로 공개하는 곳**입니다.<br>
-막혔던 부분까지 모두 기록하니, 함께 성장하고 싶은 분은 편하게 둘러보세요. 🐹
+낮에는 회사에 엔터프라이즈 AI를 도입하는 AX 매니저로 일합니다.<br>
+퇴근 후에는 Claude로 서비스를 만들고, AI로 영상을 만들어 유튜브 채널에 올립니다.<br>
+잘된 결과만 모아 두지 않고, **배우고 막히는 과정까지 그대로 기록합니다.**<br>
+같이 성장하고 싶은 분이라면 편하게 둘러보세요. 🐹
 
 [![X](https://img.shields.io/badge/X-@tm__uchal-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/tm_uchal)
 [![YouTube](https://img.shields.io/badge/YouTube-데잘알-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCA-g-EzCb2ZdWTv5Gt1wcLA)
