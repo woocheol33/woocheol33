@@ -20,9 +20,7 @@
 
 <br clear="right">
 
-| 🏆 | 🌐 | 🛠 | 📺 |
-|:-:|:-:|:-:|:-:|
-| **바이브톤 수상**<br><sub>Dragon Stakes</sub> | **몰입형 웹사이트 6개**<br><sub>브랜드 페이지</sub> | **공개 서비스 6개**<br><sub>누구나 써 볼 수 있게</sub> | **유튜브 데잘알**<br><sub>What if? We do the math.</sub> |
+<a href="#-ai로-만든-영상"><img width="100%" alt="Times Square · Vibethon award · 6 websites · 6 products · YouTube" src="./assets/stat-band.png"></a>
 
 ## A little more about me...
 
@@ -59,7 +57,7 @@ const uchal = {
 <tr>
 <td width="33%" valign="top"><a href="https://claude-fastlane.higgsfield.app"><img src="./assets/cards/fastlane.jpg" alt="THE CLAUDE FASTLANE"></a><br><b>🐹 THE CLAUDE FASTLANE</b><br><sub>Claude 활용 원데이 워크샵 모집 페이지. 스크롤을 내리면 이야기와 영상이 이어지고, 마지막에 신청으로 연결됩니다</sub></td>
 <td width="33%" valign="top"><a href="https://noainostory.higgsfield.app"><img src="./assets/cards/noaino.jpg" alt="NO AI, NO STORY"></a><br><b>📖 NO AI, NO STORY.</b><br><sub>개인 브랜드 홈페이지. 스크롤에 맞춰 영상이 재생됩니다</sub></td>
-<td width="33%" valign="top"><a href="https://goodgorilla-deck.higgsfield.app"><img src="./assets/cards/gorilla.jpg" alt="착한고릴라"></a><br><b>🦍 착한고릴라</b><br><sub>디자인 에이전시 콘셉트의 웹 제안서. 고릴라 디렉터가 안내하고, 마지막에 미팅 요청으로 연결됩니다</sub></td>
+<td width="33%" valign="top"><img src="./assets/cards/sirin.jpg" alt="SIRIN"><br><b>🍓 SIRIN 시린</b><br><sub>스마트팜 원료로 만드는 스킨케어 브랜드의 몰입형 쇼핑 페이지. 농장 영상으로 시작해서 장바구니로 이어집니다</sub></td>
 </tr>
 </table>
 
@@ -143,7 +141,7 @@ const uchal = {
 </table>
 
 <p>
-  <img width="32%" alt="AI drama: AI glasses, Christmas by the Han river" src="./assets/v_drama.gif">
+  <img width="32%" alt="AI drama: blind date wearing AI glasses" src="./assets/v_drama.gif">
   <img width="32%" alt="3D UCHAL on a data center roof" src="./assets/v_datacenter.gif">
   <img width="32%" alt="Dinosaur and mannequin cooking in a bunker" src="./assets/v_dino.gif">
   <img width="32%" alt="3D UCHAL counting coins" src="./assets/v_texas.gif">
