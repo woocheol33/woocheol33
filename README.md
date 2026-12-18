@@ -1,6 +1,6 @@
 # 우찰 UCHAL 🕶️
 
-<a href="https://claude-fastlane.higgsfield.app"><img align="right" width="250" alt="Napoleon UCHAL riding into the AI era" src="./assets/napoleon.gif"></a>
+<a href="https://claude-fastlane.higgsfield.app"><img align="right" width="215" alt="Napoleon UCHAL riding into the AI era" src="./assets/napoleon.gif"></a>
 
 **새로운 기술을 낙관적으로 바라보고, 누구보다 빠르게 활용합니다.**<br>
 **그게 제가 부의 추월차선에 올라타는 방식입니다.** 🏎️
@@ -10,14 +10,14 @@
 잘된 결과만 모아 두지 않고, **배우고 막히는 과정까지 그대로 기록합니다.**<br>
 같이 성장하고 싶은 분이라면 편하게 둘러보세요. 🐹
 
+> **한 줄 요약** &nbsp; 새 기술을 낙관적으로 보고, 빠르게 만들어 보고,<br>누구나 볼 수 있게 공개합니다.
+
 [![X](https://img.shields.io/badge/X-@tm__uchal-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/tm_uchal)
 [![YouTube](https://img.shields.io/badge/YouTube-데잘알-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCA-g-EzCb2ZdWTv5Gt1wcLA)
 [![Instagram](https://img.shields.io/badge/Instagram-@tm__uchal-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/tm_uchal)
 [![Workshop](https://img.shields.io/badge/Workshop-Claude_Fastlane-7A5CFF?style=flat-square)](https://claude-fastlane.higgsfield.app)
 
 <br clear="right">
-
-> **한 줄 요약** &nbsp; 새 기술을 낙관적으로 보고, 빠르게 만들어 보고, 누구나 볼 수 있게 공개합니다.
 
 | 🏆 | 🌐 | 🛠 | 📺 |
 |:-:|:-:|:-:|:-:|
@@ -127,7 +127,7 @@ const uchal = {
 
 ## 🎬 AI로 만든 영상
 
-촬영 없이 노트북 하나로 만듭니다. 유튜브 데잘알 영상과 3D 캐릭터 작업 중 일부입니다.
+촬영 없이 노트북 하나로 만듭니다. AI 드라마, 유튜브 데잘알, 3D 캐릭터 작업을 섞어 골랐습니다.
 
 <table>
 <tr>
@@ -142,11 +142,14 @@ const uchal = {
 </table>
 
 <p>
-  <img width="24%" alt="3D UCHAL on a data center roof" src="./assets/v_datacenter.gif">
-  <img width="24%" alt="3D UCHAL at a modular apartment factory" src="./assets/v_modular.gif">
-  <img width="24%" alt="3D UCHAL counting coins" src="./assets/v_texas.gif">
-  <img width="24%" alt="Cherry cat and friends" src="./assets/v_cherry.gif">
+  <img width="32%" alt="AI drama: AI glasses, Christmas by the Han river" src="./assets/v_drama.gif">
+  <img width="32%" alt="3D UCHAL on a data center roof" src="./assets/v_datacenter.gif">
+  <img width="32%" alt="Dinosaur and mannequin cooking in a bunker" src="./assets/v_dino.gif">
+  <img width="32%" alt="3D UCHAL counting coins" src="./assets/v_texas.gif">
+  <img width="32%" alt="Cherry cat and friends" src="./assets/v_cherry.gif">
+  <img width="32%" alt="3D UCHAL at a modular apartment factory" src="./assets/v_modular.gif">
 </p>
+<sub>AI 드라마 「AI 안경」 · 데잘알 · 종말에도 나 혼자 산다(공룡편) · 체리냥</sub>
 
 ## 📺 운영 중인 채널
 
