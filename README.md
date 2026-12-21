@@ -37,7 +37,8 @@ const uchal = {
           "Lovable", "Vercel"],
   video: ["Higgsfield", "Flow",
           "HeyGen", "Blender"],
-  building: ["10XAI",
+  building: ["SUBDROP",
+             "10XAI",
              "dragon-stakes",
              "Tekvent",
              "pilsaaht",
@@ -65,14 +66,16 @@ const uchal = {
 불편했던 점 하나에서 시작해, 주말 안에 동작하는 버전을 만들고, 누구나 써 볼 수 있게 공개합니다.
 
 <p>
+<a href="https://github.com/woocheol33/subdrop"><img width="49%" alt="SUBDROP — 영어 영상 한국어 자막" src="./assets/c2/subdrop.png"></a>
 <a href="https://dragon-stakes.vercel.app"><img width="49%" alt="Dragon Stakes — 바이브톤 수상" src="./assets/c2/dragon.png"></a>
 <a href="https://everything-is-ok.lovable.app"><img width="49%" alt="필사아잇" src="./assets/c2/pilsa.png"></a>
 <a href="https://daily-english-routine.lovable.app"><img width="49%" alt="영뀨" src="./assets/c2/youngkku.png"></a>
 </p>
 
 <details>
-<summary><b>전체 서비스 6개 보기</b></summary>
+<summary><b>전체 서비스 7개 보기</b></summary>
 
+- [**SUBDROP**](https://github.com/woocheol33/subdrop) — 영어로만 된 영상, 내 Claude가 한국어 자막으로 만들어 주는 개인 공부용 도구
 - [**10XAI**](https://github.com/tmuchal/10XAI) — "원 프롬프트로 SaaS 완성" 같은 글을 넣으면 단계별로 나눠 보여 주고, 빠진 단계·보안·비용을 따져 실제로 가능한지 알려 주는 도구
 - [**dragon-stakes**](https://github.com/tmuchal/dragon-stakes) — 용을 타고 날아다니며 보물을 차지하는 3D 게임. 바이브톤 수상작 · <a href="https://dragon-stakes.vercel.app">플레이하기</a>
 - [**Tekvent**](https://github.com/tmuchal/Tekvent) — 아시아·중동 AI 행사를 한눈에 모아 보는 캘린더 · <a href="https://tmuchal.github.io/Tekvent/">열어 보기</a>
