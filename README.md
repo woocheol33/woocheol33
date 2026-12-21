@@ -20,7 +20,9 @@
 
 <br clear="right">
 
-## 🧩 What I'm building
+<a href="#-ai로-만든-영상"><img width="100%" alt="Times Square · Vibethon award · 6 websites · 6 products · YouTube" src="./assets/stat-band.png"></a>
+
+## 🧩 오픈소스
 
 <table width="100%">
 <tr>
@@ -30,7 +32,6 @@
 </tr>
 </table>
 
-<a href="#-ai로-만든-영상"><img width="100%" alt="Times Square · Vibethon award · 6 websites · 6 products · YouTube" src="./assets/stat-band.png"></a>
 
 ## A little more about me...
 
