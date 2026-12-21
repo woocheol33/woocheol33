@@ -82,6 +82,12 @@ const uchal = {
   <td width="96">JavaScript</td>
   <td>영어로만 된 영상, 전부 한국어로 만들어버리겠다. 내 Claude가 한·영 두 줄 자막을 달아 주는 개인 공부용 도구</td>
 </tr>
+</table>
+
+<details>
+<summary><b>전체 서비스 6개 보기</b></summary>
+
+<table width="100%">
 <tr>
   <td width="200"><a href="https://github.com/tmuchal/10XAI"><b>10XAI</b></a></td>
   <td width="96">JavaScript</td>
@@ -113,6 +119,8 @@ const uchal = {
   <td>GitHub 프로필에 넣는 픽셀아트 고양이 방 카드. 이 페이지 맨 아래 그림이 바로 이것</td>
 </tr>
 </table>
+
+</details>
 
 ## 📚 직접 해 보고 정리한 글
 
