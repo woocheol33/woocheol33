@@ -49,6 +49,16 @@ const uchal = {
 };
 ```
 
+## 🧩 오픈소스
+
+<table width="100%">
+<tr>
+  <td width="180"><a href="https://github.com/woocheol33/subdrop"><b>subdrop</b></a></td>
+  <td width="150" align="right"><a href="https://github.com/woocheol33/subdrop/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/woocheol33/subdrop?style=flat-square&label=%E2%98%85&color=D4472F&labelColor=111111"></a> <a href="https://github.com/woocheol33/subdrop/forks"><img alt="forks" src="https://img.shields.io/github/forks/woocheol33/subdrop?style=flat-square&label=fork&color=555555&labelColor=111111"></a></td>
+  <td>영어로만 된 영상, 전부 한국어로 만들어버리겠다. 내 Claude가 한·영 두 줄 자막을 달아 주는 개인 공부용 도구</td>
+</tr>
+</table>
+
 ## 🧱 브랜드 페이지
 
 설명만 늘어놓는 페이지가 아니라, **갖고 싶고 가 보고 싶어지는** 페이지를 만듭니다.<br>
@@ -71,16 +81,6 @@ const uchal = {
 <td width="33%" valign="top"><a href="https://dragon-stakes.vercel.app"><img src="./assets/cards/dragon.jpg" alt="Dragon Stakes"></a><br><b>🐉 Dragon Stakes</b> <sub>🏆 바이브톤 수상</sub><br><sub>용을 타고 날아다니며 보물을 차지하는 3D 게임</sub></td>
 <td width="33%" valign="top"><a href="https://everything-is-ok.lovable.app"><img src="./assets/cards/pilsa.jpg" alt="필사아잇"></a><br><b>🐼 필사아잇</b><br><sub>매일 한 문장씩 따라 쓰며 마음을 돌보는 필사 앱</sub></td>
 <td width="33%" valign="top"><a href="https://daily-english-routine.lovable.app"><img src="./assets/cards/youngkku.jpg" alt="영뀨"></a><br><b>⚡ 영뀨</b><br><sub>하루 15분, 짧은 영어 콘텐츠로 공부하는 앱</sub></td>
-</tr>
-</table>
-
-### 오픈소스
-
-<table width="100%">
-<tr>
-  <td width="180"><a href="https://github.com/woocheol33/subdrop"><b>subdrop</b></a></td>
-  <td width="150" align="right"><a href="https://github.com/woocheol33/subdrop/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/woocheol33/subdrop?style=flat-square&label=%E2%98%85&color=D4472F&labelColor=111111"></a> <a href="https://github.com/woocheol33/subdrop/forks"><img alt="forks" src="https://img.shields.io/github/forks/woocheol33/subdrop?style=flat-square&label=fork&color=555555&labelColor=111111"></a></td>
-  <td>영어로만 된 영상, 전부 한국어로 만들어버리겠다. 내 Claude가 한·영 두 줄 자막을 달아 주는 개인 공부용 도구</td>
 </tr>
 </table>
 
