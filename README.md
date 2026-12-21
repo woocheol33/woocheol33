@@ -20,6 +20,16 @@
 
 <br clear="right">
 
+## 🧩 What I'm building
+
+<table width="100%">
+<tr>
+  <td width="180"><a href="https://github.com/woocheol33/subdrop"><b>🎬 subdrop</b></a><br><sub>NEW</sub></td>
+  <td width="150" align="right"><a href="https://github.com/woocheol33/subdrop/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/woocheol33/subdrop?style=flat-square&label=%E2%98%85&color=D4472F&labelColor=111111"></a> <a href="https://github.com/woocheol33/subdrop/forks"><img alt="forks" src="https://img.shields.io/github/forks/woocheol33/subdrop?style=flat-square&label=fork&color=555555&labelColor=111111"></a></td>
+  <td><b>영어로만 된 영상, 전부 한국어로 만들어버리겠다.</b><br>유튜브 링크 + Claude 한마디면 한·영 두 줄 자막. 11분 인터뷰 182줄을 3분 만에 · <a href="https://github.com/woocheol33/subdrop">써 보기 →</a></td>
+</tr>
+</table>
+
 <a href="#-ai로-만든-영상"><img width="100%" alt="Times Square · Vibethon award · 6 websites · 6 products · YouTube" src="./assets/stat-band.png"></a>
 
 ## A little more about me...
@@ -48,16 +58,6 @@ const uchal = {
   funFact: "나폴레옹이 되어 보기도 하고, 바이브톤에선 용을 타기도 합니다 🐉",
 };
 ```
-
-## 🧩 What I'm building
-
-<table width="100%">
-<tr>
-  <td width="180"><a href="https://github.com/woocheol33/subdrop"><b>🎬 subdrop</b></a><br><sub>NEW</sub></td>
-  <td width="150" align="right"><a href="https://github.com/woocheol33/subdrop/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/woocheol33/subdrop?style=flat-square&label=%E2%98%85&color=D4472F&labelColor=111111"></a> <a href="https://github.com/woocheol33/subdrop/forks"><img alt="forks" src="https://img.shields.io/github/forks/woocheol33/subdrop?style=flat-square&label=fork&color=555555&labelColor=111111"></a></td>
-  <td><b>영어로만 된 영상, 전부 한국어로 만들어버리겠다.</b><br>유튜브 링크 + Claude 한마디면 한·영 두 줄 자막. 11분 인터뷰 182줄을 3분 만에 · <a href="https://github.com/woocheol33/subdrop">써 보기 →</a></td>
-</tr>
-</table>
 
 ## 🧱 브랜드 페이지
 
