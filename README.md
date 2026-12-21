@@ -78,8 +78,8 @@ const uchal = {
 
 <table width="100%">
 <tr>
-  <td width="200"><a href="https://github.com/woocheol33/subdrop"><b>subdrop</b></a></td>
-  <td width="96">JavaScript</td>
+  <td width="180"><a href="https://github.com/woocheol33/subdrop"><b>subdrop</b></a></td>
+  <td width="96" align="right"><a href="https://github.com/woocheol33/subdrop/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/woocheol33/subdrop?style=flat-square&label=%E2%98%85&color=D4472F&labelColor=111111"></a></td>
   <td>영어로만 된 영상, 전부 한국어로 만들어버리겠다. 내 Claude가 한·영 두 줄 자막을 달아 주는 개인 공부용 도구</td>
 </tr>
 </table>
