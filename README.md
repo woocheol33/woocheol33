@@ -28,7 +28,7 @@
 <tr>
   <td width="180"><a href="https://github.com/woocheol33/subdrop"><b>🎬 subdrop</b></a><br><sub>NEW</sub></td>
   <td width="150" align="right"><a href="https://github.com/woocheol33/subdrop/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/woocheol33/subdrop?style=flat-square&label=%E2%98%85&color=D4472F&labelColor=111111"></a> <a href="https://github.com/woocheol33/subdrop/forks"><img alt="forks" src="https://img.shields.io/github/forks/woocheol33/subdrop?style=flat-square&label=fork&color=555555&labelColor=111111"></a></td>
-  <td><b>영어로만 된 영상, 전부 한국어로 만들어버리겠다.</b><br>유튜브 링크 + Claude 한마디면 한·영 두 줄 자막. 11분 인터뷰 182줄을 3분 만에 · <a href="https://github.com/woocheol33/subdrop">써 보기 →</a></td>
+  <td><b>영어로만 된 영상, 전부 한국어로 만들어버리겠다.</b><br>11분 인터뷰도 3분 만에 쭈우우욱 한국어 됨.<br>Claude에 붙여서 편하게 쓰십쇼 🔥 <a href="https://github.com/woocheol33/subdrop">써 보기 →</a></td>
 </tr>
 </table>
 
